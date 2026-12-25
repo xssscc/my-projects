@@ -13,6 +13,9 @@ def purity(ip):
         if risk>10: return None
         a=json.loads(get(f'http://ip-api.com/json/{ip}?fields=status,countryCode,isp,proxy,hosting,mobile',15))
         if a.get('hosting'): return None
+        page=get(f'https://scamalytics.com/ip/{ip}',15).decode('utf-8','ignore')
+        m=re.search(r'Fraud Score:\s*(\d+)',page)
+        if not m or int(m.group(1))>=30: return None
         return {'fraudScore':risk,'countryCode':(d.get('location') or {}).get('country_code'),'isp':a.get('isp')}
     except Exception:
         return None
@@ -35,7 +38,7 @@ def main():
         cands.sort(key=lambda s:((s.get('vpn_probe') or {}).get('last_success_at') or '', s.get('speed_bps') or 0),reverse=True)
         seen=set(); picked=[]
         limit=MAXN.get(cc,4)
-        for s in cands[:60]:
+        for s in cands[:150]:
             ip=s.get('ip') or s.get('server')
             if not ip or ip in seen: continue
             seen.add(ip)
