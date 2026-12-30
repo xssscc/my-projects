@@ -1,8 +1,8 @@
 proxies:
   - name: JP-Clean-1-f0
     type: openvpn
-    server: 60.47.231.244
-    port: 1917
+    server: 114.182.70.143
+    port: 1411
     proto: tcp
     username: vpn
     password: vpn
@@ -92,8 +92,8 @@ proxies:
       -----END RSA PRIVATE KEY-----
   - name: JP-Clean-2-f0
     type: openvpn
-    server: 42.146.120.125
-    port: 995
+    server: 220.100.116.143
+    port: 5555
     proto: tcp
     username: vpn
     password: vpn
@@ -183,8 +183,8 @@ proxies:
       -----END RSA PRIVATE KEY-----
   - name: JP-Clean-3-f0
     type: openvpn
-    server: 118.241.179.243
-    port: 1839
+    server: 111.110.253.12
+    port: 1562
     proto: tcp
     username: vpn
     password: vpn
@@ -274,8 +274,8 @@ proxies:
       -----END RSA PRIVATE KEY-----
   - name: JP-Clean-4-f0
     type: openvpn
-    server: 126.61.112.7
-    port: 1589
+    server: 126.214.255.206
+    port: 1394
     proto: tcp
     username: vpn
     password: vpn
@@ -365,8 +365,8 @@ proxies:
       -----END RSA PRIVATE KEY-----
   - name: JP-Clean-5-f0
     type: openvpn
-    server: 126.214.255.206
-    port: 1394
+    server: 222.9.64.4
+    port: 1432
     proto: tcp
     username: vpn
     password: vpn
@@ -547,8 +547,8 @@ proxies:
       -----END RSA PRIVATE KEY-----
   - name: JP-Clean-7-f0
     type: openvpn
-    server: 60.71.20.40
-    port: 1722
+    server: 203.145.125.82
+    port: 1439
     proto: tcp
     username: vpn
     password: vpn
@@ -638,8 +638,8 @@ proxies:
       -----END RSA PRIVATE KEY-----
   - name: JP-Clean-8-f0
     type: openvpn
-    server: 114.19.189.11
-    port: 1970
+    server: 118.104.79.222
+    port: 1289
     proto: tcp
     username: vpn
     password: vpn
