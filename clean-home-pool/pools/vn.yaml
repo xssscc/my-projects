@@ -1,8 +1,8 @@
 proxies:
   - name: VN-Clean-1-f0
     type: openvpn
-    server: 118.68.58.86
-    port: 1548
+    server: 113.190.254.210
+    port: 1561
     proto: tcp
     username: vpn
     password: vpn
@@ -92,8 +92,8 @@ proxies:
       -----END RSA PRIVATE KEY-----
   - name: VN-Clean-2-f0
     type: openvpn
-    server: 118.71.204.136
-    port: 1368
+    server: 115.72.107.76
+    port: 1550
     proto: tcp
     username: vpn
     password: vpn
