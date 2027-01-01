@@ -1,7 +1,7 @@
 proxies:
   - name: KR-Clean-1-f0
     type: openvpn
-    server: 119.204.3.85
+    server: 59.5.53.88
     port: 995
     proto: tcp
     username: vpn
@@ -92,8 +92,8 @@ proxies:
       -----END RSA PRIVATE KEY-----
   - name: KR-Clean-2-f0
     type: openvpn
-    server: 121.161.137.226
-    port: 995
+    server: 222.101.137.194
+    port: 1520
     proto: tcp
     username: vpn
     password: vpn
@@ -183,7 +183,7 @@ proxies:
       -----END RSA PRIVATE KEY-----
   - name: KR-Clean-3-f0
     type: openvpn
-    server: 183.105.21.42
+    server: 125.250.81.28
     port: 995
     proto: tcp
     username: vpn
@@ -274,8 +274,8 @@ proxies:
       -----END RSA PRIVATE KEY-----
   - name: KR-Clean-4-f0
     type: openvpn
-    server: 221.163.129.113
-    port: 1536
+    server: 183.99.213.108
+    port: 995
     proto: tcp
     username: vpn
     password: vpn
@@ -365,7 +365,7 @@ proxies:
       -----END RSA PRIVATE KEY-----
   - name: KR-Clean-5-f0
     type: openvpn
-    server: 59.17.252.48
+    server: 125.133.234.181
     port: 995
     proto: tcp
     username: vpn
@@ -456,8 +456,8 @@ proxies:
       -----END RSA PRIVATE KEY-----
   - name: KR-Clean-6-f0
     type: openvpn
-    server: 175.212.202.252
-    port: 995
+    server: 124.254.220.203
+    port: 1567
     proto: tcp
     username: vpn
     password: vpn
